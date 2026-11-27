@@ -1,0 +1,7 @@
+# Système
+.DS_Store
+Thumbs.db
+~$*
+
+# Documents de travail non publiés (données de contact réelles)
+*Formulaire_unique*
